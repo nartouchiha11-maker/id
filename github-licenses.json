@@ -77,6 +77,41 @@
       "expiresAt": null,
       "revoked": false,
       "createdAt": "2026-12-15T17:11:23.090Z"
+    },
+    "aa881d58969a5a0e7ea04adea61b5547e447d92c9de29c075adbc55be363c43b": {
+      "label": "Paket Mingguan 7 Hari #1",
+      "plan": "pro",
+      "expiresAt": "2026-12-23T13:39:32.167Z",
+      "revoked": false,
+      "createdAt": "2026-12-16T13:39:32.171Z"
+    },
+    "7fa617cfb809338d44debcdb1cca8f48924d469ef6dc47477645fa063ae60647": {
+      "label": "Paket Mingguan 7 Hari #2",
+      "plan": "pro",
+      "expiresAt": "2026-12-23T13:39:32.260Z",
+      "revoked": false,
+      "createdAt": "2026-12-16T13:39:32.263Z"
+    },
+    "c1f3a83d6e10e196b719925a3885147b997cf4a84f738402d766bcd062c6c9aa": {
+      "label": "Paket Mingguan 7 Hari #3",
+      "plan": "pro",
+      "expiresAt": "2026-12-23T13:39:32.336Z",
+      "revoked": false,
+      "createdAt": "2026-12-16T13:39:32.339Z"
+    },
+    "209bcccc22f56aa4d952566bcd388dc3fd778523f01080a116a41aad0b492ff7": {
+      "label": "Paket Mingguan 7 Hari #4",
+      "plan": "pro",
+      "expiresAt": "2026-12-23T13:39:32.414Z",
+      "revoked": false,
+      "createdAt": "2026-12-16T13:39:32.417Z"
+    },
+    "96e3a46b23caf6f77b7d099dea973c6e065a75fa700499992d7ca539579b98f0": {
+      "label": "Paket Mingguan 7 Hari #5",
+      "plan": "pro",
+      "expiresAt": "2026-12-23T13:39:32.494Z",
+      "revoked": false,
+      "createdAt": "2026-12-16T13:39:32.497Z"
     }
   }
 }
