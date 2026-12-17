@@ -85,13 +85,6 @@
       "revoked": false,
       "createdAt": "2026-12-16T13:39:32.171Z"
     },
-    "7fa617cfb809338d44debcdb1cca8f48924d469ef6dc47477645fa063ae60647": {
-      "label": "Paket Mingguan 7 Hari #2",
-      "plan": "pro",
-      "expiresAt": "2026-12-23T13:39:32.260Z",
-      "revoked": false,
-      "createdAt": "2026-12-16T13:39:32.263Z"
-    },
     "c1f3a83d6e10e196b719925a3885147b997cf4a84f738402d766bcd062c6c9aa": {
       "label": "Paket Mingguan 7 Hari #3",
       "plan": "pro",
