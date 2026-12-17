@@ -8,13 +8,6 @@
       "revoked": false,
       "createdAt": "2026-12-15T17:01:23.736Z"
     },
-    "412e557ec8a1faa4aefd2ff456727807c493bc6cc5b9f37621a6c521c62faffb": {
-      "label": "Paket 30 Hari #1",
-      "plan": "pro",
-      "expiresAt": "2027-01-14T17:11:22.286Z",
-      "revoked": false,
-      "createdAt": "2026-12-15T17:11:22.289Z"
-    },
     "148e41607f8840f0795346a6fea6bac3bb0fd56a60bf35782f4f9e2ca6c44f69": {
       "label": "Paket 30 Hari #2",
       "plan": "pro",
